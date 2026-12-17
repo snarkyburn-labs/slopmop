@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SlopMop</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="shared/monetize.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🧽</div>
+    <div class="titles">
+      <h1>SlopMop</h1>
+      <p id="tagline"></p>
+    </div>
+    <label class="switch big" title="Turn everything on or off">
+      <input type="checkbox" data-key="enabled"><span></span>
+    </label>
+  </header>
+
+  <p class="stat" id="stat"></p>
+
+  <section class="group">
+    <h2>Google</h2>
+    <label class="row"><span>Hide AI Overviews &amp; AI Mode</span><span class="switch"><input type="checkbox" data-key="googleHideAiOverview"><span></span></span></label>
+    <label class="row"><span>Web results only <small>most reliable, also drops maps &amp; panels</small></span><span class="switch"><input type="checkbox" data-key="googleWebOnly"><span></span></span></label>
+  </section>
+
+  <section class="group">
+    <h2>YouTube</h2>
+    <label class="row"><span>Hide Shorts</span><span class="switch"><input type="checkbox" data-key="youtubeHideShorts"><span></span></span></label>
+    <label class="row"><span>Hide community posts in feeds</span><span class="switch"><input type="checkbox" data-key="youtubeHidePosts"><span></span></span></label>
+    <label class="row"><span>Sleep mode <small>fades out the last minute of long videos</small></span><span class="switch"><input type="checkbox" data-key="youtubeSleepFade"><span></span></span></label>
+  </section>
+
+  <section class="group">
+    <h2>Reddit</h2>
+    <div class="row">
+      <span>Auto-generated usernames <small>often throwaways or bots, not always</small></span>
+      <select data-key="redditDefaultNames">
+        <option value="off">Show</option>
+        <option value="dim">Dim</option>
+        <option value="hide">Hide</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="group">
+    <h2>Any website</h2>
+    <button id="zap" class="zap">⚡ Zap something on this page</button>
+    <p class="zapinfo" id="zapinfo"></p>
+  </section>
+
+  <div id="rate"></div>
+
+  <div id="monetize"></div>
+
+  <footer>Made by the SnarkyBurn people · no tracking, ever</footer>
+
+  <script src="settings.js"></script>
+  <script src="shared/brand.js"></script>
+  <script src="copy.js"></script>
+  <script src="shared/monetize.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

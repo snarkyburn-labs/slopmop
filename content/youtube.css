@@ -1,0 +1,26 @@
+/* ---- Shorts ---- */
+html:not(.sm-keep-shorts) ytd-reel-shelf-renderer,
+html:not(.sm-keep-shorts) ytd-rich-shelf-renderer[is-shorts],
+html:not(.sm-keep-shorts) ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html:not(.sm-keep-shorts) ytd-rich-section-renderer:has(ytm-shorts-lockup-view-model),
+html:not(.sm-keep-shorts) grid-shelf-view-model:has(ytm-shorts-lockup-view-model),
+html:not(.sm-keep-shorts) ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model),
+html:not(.sm-keep-shorts) ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html:not(.sm-keep-shorts) ytd-video-renderer:has(a[href^="/shorts/"]),
+html:not(.sm-keep-shorts) ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html:not(.sm-keep-shorts) ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html:not(.sm-keep-shorts) ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+html:not(.sm-keep-shorts) [data-sm-shorts-chip],
+html:not(.sm-keep-shorts) yt-tab-shape[tab-title="Shorts"],
+html:not(.sm-keep-shorts) yt-chip-cloud-chip-renderer:has(yt-formatted-string[title="Shorts"]) {
+  display: none !important;
+}
+
+/* ---- Community posts in feeds (a channel's own Posts tab is left alone) ---- */
+html:not(.sm-keep-posts) ytd-browse:not([page-subtype="channels"]) ytd-rich-section-renderer:has(ytd-post-renderer),
+html:not(.sm-keep-posts) ytd-browse:not([page-subtype="channels"]) ytd-rich-item-renderer:has(ytd-post-renderer),
+html:not(.sm-keep-posts) ytd-browse:not([page-subtype="channels"]) ytd-rich-section-renderer:has(ytd-backstage-post-thread-renderer),
+html:not(.sm-keep-posts) ytd-watch-flexy ytd-post-renderer,
+html:not(.sm-keep-posts) ytd-search ytd-post-renderer {
+  display: none !important;
+}

@@ -1,0 +1,14 @@
+/* Accounts with Reddit's auto-generated "Word_Word1234" style names */
+html.sm-reddit-dim [data-sm-defaultname] { opacity: .3; transition: opacity .15s; }
+html.sm-reddit-dim [data-sm-defaultname]:hover { opacity: 1; }
+
+/* Hide mode: posts disappear; comments keep their header (so replies stay readable) but the body is hidden */
+html.sm-reddit-hide shreddit-post[data-sm-defaultname],
+html.sm-reddit-hide article:has(> shreddit-post[data-sm-defaultname]),
+html.sm-reddit-hide .thing.link[data-sm-defaultname] { display: none !important; }
+html.sm-reddit-hide shreddit-comment[data-sm-defaultname] > [slot="comment"],
+html.sm-reddit-hide .thing.comment[data-sm-defaultname] > .entry .usertext-body { display: none !important; }
+html.sm-reddit-hide shreddit-comment[data-sm-defaultname] > [slot="commentMeta"]::after,
+html.sm-reddit-hide .thing.comment[data-sm-defaultname] > .entry .tagline::after {
+  content: " · hidden by SlopMop (auto-generated username)"; opacity: .6; font-size: 12px;
+}

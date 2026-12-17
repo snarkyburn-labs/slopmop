@@ -1,0 +1,4 @@
+/* AI Overview blocks found by google.js */
+html:not(.sm-keep-aio) [data-slopmop-aio] { display: none !important; }
+/* "AI Mode" tab (udm=50) */
+html:not(.sm-keep-aio) a[href*="udm=50"] { display: none !important; }

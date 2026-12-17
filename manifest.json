@@ -1,0 +1,135 @@
+{
+  "manifest_version": 3,
+  "name": "SlopMop \u2013 Hide AI Overviews, Shorts & Web Clutter",
+  "short_name": "SlopMop",
+  "version": "1.0.1",
+  "description": "Mops up AI Overviews, YouTube Shorts & community posts, bot-looking Reddit accounts, and any element you zap.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://www.google.co.uk/*",
+    "https://www.google.ca/*",
+    "https://www.google.com.au/*",
+    "https://www.google.de/*",
+    "https://www.google.fr/*",
+    "https://www.google.es/*",
+    "https://www.google.it/*",
+    "https://www.google.nl/*",
+    "https://www.google.co.il/*",
+    "https://www.google.co.in/*",
+    "https://www.google.com.br/*",
+    "https://www.google.com.mx/*",
+    "https://www.google.pl/*",
+    "https://www.google.se/*",
+    "https://www.google.ch/*",
+    "https://www.google.at/*",
+    "https://www.google.be/*",
+    "https://www.google.ie/*",
+    "https://www.google.co.nz/*",
+    "https://www.google.co.za/*",
+    "https://www.google.co.jp/*",
+    "https://www.youtube.com/*",
+    "https://www.reddit.com/*",
+    "https://old.reddit.com/*"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "google_web_only",
+        "enabled": false,
+        "path": "rules/google_web_only.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/*",
+        "https://www.google.co.uk/*",
+        "https://www.google.ca/*",
+        "https://www.google.com.au/*",
+        "https://www.google.de/*",
+        "https://www.google.fr/*",
+        "https://www.google.es/*",
+        "https://www.google.it/*",
+        "https://www.google.nl/*",
+        "https://www.google.co.il/*",
+        "https://www.google.co.in/*",
+        "https://www.google.com.br/*",
+        "https://www.google.com.mx/*",
+        "https://www.google.pl/*",
+        "https://www.google.se/*",
+        "https://www.google.ch/*",
+        "https://www.google.at/*",
+        "https://www.google.be/*",
+        "https://www.google.ie/*",
+        "https://www.google.co.nz/*",
+        "https://www.google.co.za/*",
+        "https://www.google.co.jp/*"
+      ],
+      "js": [
+        "settings.js",
+        "content/common.js",
+        "content/google.js"
+      ],
+      "css": [
+        "content/google.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "settings.js",
+        "content/common.js",
+        "content/youtube.js"
+      ],
+      "css": [
+        "content/youtube.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.reddit.com/*",
+        "https://old.reddit.com/*"
+      ],
+      "js": [
+        "settings.js",
+        "content/common.js",
+        "content/reddit.js"
+      ],
+      "css": [
+        "content/reddit.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

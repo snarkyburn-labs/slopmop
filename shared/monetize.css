@@ -1,0 +1,9 @@
+.mz-card { border-radius: 12px; padding: 12px 14px; margin-top: 10px; }
+.mz-support { background: linear-gradient(135deg, #2a1608, #3a1d0a); border: 1px solid #ff7a1a55; }
+.mz-deals { background: linear-gradient(135deg, #0d1f2a, #102a38); border: 1px solid #2bb3ff55; }
+.mz-label { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .7; margin-bottom: 4px; }
+.mz-text { margin: 0 0 10px; font-size: 13px; line-height: 1.4; }
+.mz-btn { display: inline-block; padding: 7px 14px; border-radius: 999px; font-weight: 700; font-size: 13px; text-decoration: none; }
+.mz-btn-support { background: #ff7a1a; color: #1a0d03; }
+.mz-btn-deals { background: #2bb3ff; color: #031520; }
+.mz-btn:hover { filter: brightness(1.1); }
